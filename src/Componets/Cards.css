@@ -1,0 +1,84 @@
+.main {
+    padding: 2rem 4rem;
+    background-color: aquamarine;
+
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+
+
+}
+
+.cards {
+    border: 1px solid black;
+    border-radius: 2px;
+    position: relative;
+    background-color: aliceblue;
+}
+
+.cards img {
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+    border-radius: 2px;
+    padding: 1rem;
+}
+
+h1 {
+    font-size: 16px;
+    padding: 1rem;
+}
+
+p {
+    font-size: 12px;
+    padding: 1rem;
+    height: 100px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+span {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    cursor: pointer;
+    color: red;
+    font-size: 28px;
+}
+
+.date {
+    font-size: 12px;
+    padding: 1rem;
+    color: gray;
+    height: 0px !important;
+}
+
+.buttondiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 2rem;
+    transition: all 0.3s ease;
+}
+
+button {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+}
+
+.loder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 20px;
+    color: red;
+}
